@@ -1,0 +1,18 @@
+{
+ "snow":["fff8ee",0.55], "shell":["fff8eb",0.61,0,"stucco"], "wall":["f6e8d6",0.77,0,"stucco"],
+ "blush":["f5bcb8",0.65,0,"stucco"], "mould":["ffeedc",0.42], "paint":["fac4bd",0.44],
+ "ballet":["e8a29d",0.46], "velvet":["dc8b8e",0.87,0,"cloth"], "silk":["ffcac4",0.7,0,"cloth"],
+ "lace":["fff8e6",0.88,0,"lace",0.74], "flax":["fff3df",0.91,0,"cloth"], "oat":["d0b69b",0.84,0,"cloth"],
+ "cocoa":["9b6645",0.79,0,"cloth"],"rug":["ffecd6",1,0,"rug"],"rugRose":["f0b4aa",1,0,"rug"],
+ "tile":["faf0db",0.35,0,"floor"],"stone":["f6ede0",0.4,0,"stone"],"marble":["fffbef",0.21,0,"marble"],
+ "oak":["e7b487",0.5,0,"wood"],"walnut":["955731",0.59,0,"wood"],"parquet":["efc699",0.54,0,"parquet"],
+ "gilt":["f1bd77",0.28,0.82],"bronze":["755038",0.4,0.6],"nickel":["ddd6cb",0.24,0.86],
+ "ebony":["302521",0.28,0.27],"ink":["211c24",0.2],"ivory":["fff9ec",0.16],"glaze":["f6afb2",0.19],
+ "window":["a7e0ea",0.12,0.4,"",0.11],"crystal":["c6e6f3",0.08,0.53,"",0.25],"mirror":["e3d1c0",0.08,0.97],
+ "bulb":["fff1cd",0.3],"strip":["ffdf9a",0.44],"stripe":["fff1db",0.78,0,"stripe"],"sand":["efce99",0.98,0,"rug"],
+ "leaf":["607133",0.76],"palm":["899347",0.73],"pine":["314932",0.8],"sage":["a8b376",0.85],
+ "petal":["ffdad4",0.87],"berry":["ad2737",0.47],"ruby":["eb3934",0.35],"wine":["a33150",0.74,0,"cloth"],
+ "blue":["3b3463",0.56],"honey":["cd7228",0.69],"puff":["f6b865",0.73],"tide":["589d99",0.4],
+ "pool":["52b6c3",0.24,0,"floor"],"lawn":["8e9d5a",0.9,0,"rug"],"linenBlue":["718da2",0.86,0,"cloth"],
+ "screen":["92d6ff",0.31],"roseLight":["ff8bba",0.35],"leather":["744134",0.47],"mint":["c6dfc6",0.39]
+}

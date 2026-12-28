@@ -1,0 +1,10 @@
+node_modules/
+dist/
+work/
+delivery/
+.venv/
+*.blend[0-9]*
+__pycache__/
+.DS_Store
+.env*
+*.log
