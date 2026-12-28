@@ -1,0 +1,141 @@
+{
+  "base": "https://landiwang0407.github.io/sakura-bay-residence/",
+  "name": "tablet",
+  "conf": {
+    "width": 1180,
+    "height": 820,
+    "touch": true,
+    "ratio": 2
+  },
+  "issues": [],
+  "views": {
+    "bay": {
+      "fps": 60,
+      "p95ms": 19,
+      "frames": 127,
+      "resolution": [
+        1600,
+        1112
+      ],
+      "lost": false,
+      "state": {
+        "key": "bay",
+        "pos": {
+          "x": 8.1,
+          "z": 26.94,
+          "y": 0
+        },
+        "angle": null,
+        "guide": 0,
+        "focus": "",
+        "open": [],
+        "night": 0,
+        "lit": true,
+        "quality": 1,
+        "fps": 60.00220191566662,
+        "loading": [],
+        "zones": [
+          "shell",
+          "coast",
+          "far",
+          "botany"
+        ],
+        "calls": 141,
+        "triangles": 1029795
+      }
+    },
+    "bedroom": {
+      "fps": 60.4,
+      "p95ms": 18,
+      "frames": 127,
+      "resolution": [
+        1600,
+        1112
+      ],
+      "lost": false,
+      "state": {
+        "key": "bedroom",
+        "pos": {
+          "x": 6.667,
+          "z": 2.69,
+          "y": 4.25
+        },
+        "angle": null,
+        "guide": 0,
+        "focus": "",
+        "open": [],
+        "night": 0,
+        "lit": true,
+        "quality": 1,
+        "fps": 60.00550509221029,
+        "loading": [],
+        "zones": [
+          "shell",
+          "coast",
+          "far",
+          "botany",
+          "bedroom",
+          "salon",
+          "wardrobe"
+        ],
+        "calls": 85,
+        "triangles": 605646
+      }
+    },
+    "kitchen": {
+      "fps": 60.3,
+      "p95ms": 18,
+      "frames": 127,
+      "resolution": [
+        1112,
+        1600
+      ],
+      "lost": false,
+      "state": {
+        "key": "kitchen",
+        "pos": {
+          "x": 5.68,
+          "z": 1.06,
+          "y": 0
+        },
+        "angle": null,
+        "guide": 0,
+        "focus": "",
+        "open": [
+          "entry"
+        ],
+        "night": 0,
+        "lit": true,
+        "quality": 1,
+        "fps": 59.99889910276873,
+        "loading": [],
+        "zones": [
+          "shell",
+          "coast",
+          "far",
+          "botany",
+          "bedroom",
+          "salon",
+          "wardrobe",
+          "west",
+          "studio",
+          "kitchen",
+          "tea"
+        ],
+        "calls": 74,
+        "triangles": 448262
+      }
+    }
+  },
+  "checks": [
+    "touch navigation and stairs",
+    "multitouch joystick and look",
+    "rotate"
+  ],
+  "engine": "chromium",
+  "version": "159.0.8154.113",
+  "status": 200,
+  "initialMs": 3977,
+  "bytes": 5642736,
+  "pass": true
+}

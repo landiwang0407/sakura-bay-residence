@@ -1,0 +1,215 @@
+{
+  "verifiedAt": "2026-12-29T02:12:12.603520+08:00",
+  "base": "https://landiwang0407.github.io/sakura-bay-residence/",
+  "bytes": 13229088,
+  "results": [
+    {
+      "file": "index.html",
+      "status": 200,
+      "bytes": 1394,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/",
+      "sha256": "9117ef0daf12fa5545ff2bbad083b863fc23e9b5b0b43ba0738fdd236bcfc0f9",
+      "identical": true
+    },
+    {
+      "file": "ThirdPartyNotices.txt",
+      "status": 200,
+      "bytes": 2267,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/ThirdPartyNotices.txt",
+      "sha256": "471293582a59501081558b0bfcfbec9835f682361502c958dec732c2d6987bf2",
+      "identical": true
+    },
+    {
+      "file": "assets/index-BzOvG6Kd.css",
+      "status": 200,
+      "bytes": 5266,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/assets/index-BzOvG6Kd.css",
+      "sha256": "0213f552209033a76ed5e2e0f21b77ca7405281d32f0cf447f114a1dd48ccb28",
+      "identical": true
+    },
+    {
+      "file": "assets/index-Dn-foQ11.js",
+      "status": 200,
+      "bytes": 714185,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/assets/index-Dn-foQ11.js",
+      "sha256": "7afef2d29c29157efa3691b2fe80818a0fec118f05c4092ee6ab5d5450ed32ac",
+      "identical": true
+    },
+    {
+      "file": "estate/bath.glb",
+      "status": 200,
+      "bytes": 442976,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/bath.glb",
+      "sha256": "2312d8da8e02cac636907486ee95ed00455835f5e5862c83076d55d1dd9821d7",
+      "identical": true
+    },
+    {
+      "file": "estate/bedroom.glb",
+      "status": 200,
+      "bytes": 1511268,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/bedroom.glb",
+      "sha256": "39b8b25fd50c7d38c334c3a1c7a66d48f913befbe00b5f95e68196af75134e7a",
+      "identical": true
+    },
+    {
+      "file": "estate/botany.glb",
+      "status": 200,
+      "bytes": 1653520,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/botany.glb",
+      "sha256": "fb21958d8668dbf182e40a0a50ff29241d988924a20517d405d629f78a5d3f9b",
+      "identical": true
+    },
+    {
+      "file": "estate/cloth.webp",
+      "status": 200,
+      "bytes": 73912,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/cloth.webp",
+      "sha256": "56a451d2c396910c2bf61528dcfec43178aa45718c0ff765856926ef031b4c07",
+      "identical": true
+    },
+    {
+      "file": "estate/coast.glb",
+      "status": 200,
+      "bytes": 1033808,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/coast.glb",
+      "sha256": "0ad55124c9df503977c58cf86561f138b2919037b347960c6da9b80f3eec60c3",
+      "identical": true
+    },
+    {
+      "file": "estate/far.glb",
+      "status": 200,
+      "bytes": 1133040,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/far.glb",
+      "sha256": "19917e6b828fe16e12627c36f9f4585f4bd15c200f39609235d38690a9bd1007",
+      "identical": true
+    },
+    {
+      "file": "estate/floor.webp",
+      "status": 200,
+      "bytes": 13244,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/floor.webp",
+      "sha256": "76c955fa4c4dee4eb8f77b98c30638c13624daf034e27ae85f5550eb1de29b11",
+      "identical": true
+    },
+    {
+      "file": "estate/kitchen.glb",
+      "status": 200,
+      "bytes": 1028560,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/kitchen.glb",
+      "sha256": "758617dbe5e5667736ed656f2c637fb94d0ccb5ae0c5793425af65e31f446963",
+      "identical": true
+    },
+    {
+      "file": "estate/lace.webp",
+      "status": 200,
+      "bytes": 37630,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/lace.webp",
+      "sha256": "1c1136f5af29021f1d94506a3c40a66ffc6acd08560f38caef4a09529fa5f898",
+      "identical": true
+    },
+    {
+      "file": "estate/marble.webp",
+      "status": 200,
+      "bytes": 12574,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/marble.webp",
+      "sha256": "c2408203fc0bba7bbedc98372b9f9bb785292e314f5dd132bcf242d2873ca2f2",
+      "identical": true
+    },
+    {
+      "file": "estate/parquet.webp",
+      "status": 200,
+      "bytes": 31188,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/parquet.webp",
+      "sha256": "652b9f05c6ddb9e2f25af81fe8c624acc1461c8d712acffdd8a6e38da49a1513",
+      "identical": true
+    },
+    {
+      "file": "estate/rug.webp",
+      "status": 200,
+      "bytes": 105178,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/rug.webp",
+      "sha256": "55251fad64a7deecd02e31656af4e392b76070826fd0bb6ae69f57e6ac9aefe3",
+      "identical": true
+    },
+    {
+      "file": "estate/salon.glb",
+      "status": 200,
+      "bytes": 557500,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/salon.glb",
+      "sha256": "a2ff3566202504d17688672d0bc031ee1175117b0033e8b6a4e5c8b9c0db9f0e",
+      "identical": true
+    },
+    {
+      "file": "estate/shell.glb",
+      "status": 200,
+      "bytes": 1203956,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/shell.glb",
+      "sha256": "5a141ba57286550d57dc225c6ac01bf818e842e9ae1f75c203f8ea1b7e6643db",
+      "identical": true
+    },
+    {
+      "file": "estate/stone.webp",
+      "status": 200,
+      "bytes": 42382,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/stone.webp",
+      "sha256": "47b05745cc885cf6339868cde0bdac9dbb7f4d84edb74edb779c044c74171b43",
+      "identical": true
+    },
+    {
+      "file": "estate/stripe.webp",
+      "status": 200,
+      "bytes": 49418,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/stripe.webp",
+      "sha256": "c280591f0cfe2d0618cffb3af75b99b2c7fc84d1713b69e63bab08f25d13e86c",
+      "identical": true
+    },
+    {
+      "file": "estate/stucco.webp",
+      "status": 200,
+      "bytes": 33152,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/stucco.webp",
+      "sha256": "bf77a06a743806253735cc959eab58bd82fb7749f9986da69b05f4d831862563",
+      "identical": true
+    },
+    {
+      "file": "estate/studio.glb",
+      "status": 200,
+      "bytes": 368236,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/studio.glb",
+      "sha256": "b2d3b56dbce33cc4520efff4b6c86808da36197d35c509f2bc04e3037d403bdb",
+      "identical": true
+    },
+    {
+      "file": "estate/tea.glb",
+      "status": 200,
+      "bytes": 1086796,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/tea.glb",
+      "sha256": "227f948cea3c69a72263ca790c38a3d5add3c28f852f678e6380f2c4ac92ffb6",
+      "identical": true
+    },
+    {
+      "file": "estate/wardrobe.glb",
+      "status": 200,
+      "bytes": 1547408,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/wardrobe.glb",
+      "sha256": "ae3826b47f1a6e2df5e87c1ef6270de8a598ff772abef2e3332eac33fd81d112",
+      "identical": true
+    },
+    {
+      "file": "estate/west.glb",
+      "status": 200,
+      "bytes": 514076,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/west.glb",
+      "sha256": "7367173bf6e1805c0792dcd1407b7c0a5fd5fb13db788b06a4c49575b2c9c73a",
+      "identical": true
+    },
+    {
+      "file": "estate/wood.webp",
+      "status": 200,
+      "bytes": 26154,
+      "url": "https://landiwang0407.github.io/sakura-bay-residence/estate/wood.webp",
+      "sha256": "42139503d264abf54b5262fab968cd02483b7cec1379fa5530b2397c303bb4f1",
+      "identical": true
+    }
+  ]
+}

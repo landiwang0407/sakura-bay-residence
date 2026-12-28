@@ -1,0 +1,217 @@
+{
+  "base": "https://landiwang0407.github.io/sakura-bay-residence/",
+  "name": "desktop",
+  "conf": {
+    "width": 1500,
+    "height": 950
+  },
+  "issues": [],
+  "views": {
+    "bay": {
+      "fps": 60.3,
+      "p95ms": 20,
+      "frames": 127,
+      "resolution": [
+        1500,
+        950
+      ],
+      "lost": false,
+      "state": {
+        "key": "bay",
+        "pos": {
+          "x": 8.1,
+          "z": 26.94,
+          "y": 0
+        },
+        "angle": null,
+        "guide": 0,
+        "focus": "",
+        "open": [],
+        "night": 0,
+        "lit": true,
+        "quality": 2,
+        "fps": 60.002201915666646,
+        "loading": [],
+        "zones": [
+          "shell",
+          "far",
+          "coast",
+          "botany"
+        ],
+        "calls": 141,
+        "triangles": 1029795
+      }
+    },
+    "salon": {
+      "fps": 60.4,
+      "p95ms": 21,
+      "frames": 127,
+      "resolution": [
+        1500,
+        950
+      ],
+      "lost": false,
+      "state": {
+        "key": "salon",
+        "pos": {
+          "x": 4.32,
+          "z": 7.241,
+          "y": 0
+        },
+        "angle": null,
+        "guide": 0,
+        "focus": "",
+        "open": [],
+        "night": 0,
+        "lit": true,
+        "quality": 2,
+        "fps": 60.00220191566662,
+        "loading": [],
+        "zones": [
+          "shell",
+          "far",
+          "coast",
+          "botany",
+          "salon",
+          "tea"
+        ],
+        "calls": 83,
+        "triangles": 560407
+      }
+    },
+    "bedroom": {
+      "fps": 60.1,
+      "p95ms": 18,
+      "frames": 127,
+      "resolution": [
+        1500,
+        950
+      ],
+      "lost": false,
+      "state": {
+        "key": "bedroom",
+        "pos": {
+          "x": 6.667,
+          "z": 2.69,
+          "y": 4.25
+        },
+        "angle": null,
+        "guide": 0,
+        "focus": "",
+        "open": [],
+        "night": 0,
+        "lit": true,
+        "quality": 2,
+        "fps": 60.00550509221029,
+        "loading": [],
+        "zones": [
+          "shell",
+          "far",
+          "coast",
+          "botany",
+          "salon",
+          "tea",
+          "bedroom",
+          "wardrobe"
+        ],
+        "calls": 86,
+        "triangles": 605662
+      }
+    },
+    "wardrobe": {
+      "fps": 60,
+      "p95ms": 18,
+      "frames": 127,
+      "resolution": [
+        1500,
+        950
+      ],
+      "lost": false,
+      "state": {
+        "key": "wardrobe",
+        "pos": {
+          "x": 5.73,
+          "z": -1.64,
+          "y": 4.25
+        },
+        "angle": null,
+        "guide": 0,
+        "focus": "",
+        "open": [],
+        "night": 0,
+        "lit": true,
+        "quality": 2,
+        "fps": 59.99889910276885,
+        "loading": [],
+        "zones": [
+          "shell",
+          "far",
+          "coast",
+          "botany",
+          "salon",
+          "tea",
+          "bedroom",
+          "wardrobe",
+          "bath"
+        ],
+        "calls": 99,
+        "triangles": 667466
+      }
+    },
+    "kitchen": {
+      "fps": 60,
+      "p95ms": 18,
+      "frames": 127,
+      "resolution": [
+        1500,
+        950
+      ],
+      "lost": false,
+      "state": {
+        "key": "kitchen",
+        "pos": {
+          "x": 5.68,
+          "z": 1.06,
+          "y": 0
+        },
+        "angle": null,
+        "guide": 0,
+        "focus": "",
+        "open": [],
+        "night": 0,
+        "lit": true,
+        "quality": 2,
+        "fps": 60.00220191566668,
+        "loading": [],
+        "zones": [
+          "shell",
+          "far",
+          "coast",
+          "botany",
+          "salon",
+          "tea",
+          "bedroom",
+          "wardrobe",
+          "bath",
+          "kitchen"
+        ],
+        "calls": 78,
+        "triangles": 493990
+      }
+    }
+  },
+  "checks": [
+    "room navigation",
+    "entry and walk",
+    "stair round trip",
+    "night, lighting and audio",
+    "quality switch",
+    "fullscreen round trip"
+  ],
+  "engine": "chromium",
+  "version": "159.0.8154.113",
+  "status": 200,
+  "initialMs": 3522,
+  "bytes": 5817756,
+  "pass": true
+}
