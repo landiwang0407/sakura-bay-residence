@@ -10,6 +10,12 @@
 <section id="loader" style="position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:#f5eee5;color:#735241">
   <h1 style="font:normal 28px serif;letter-spacing:.13em">樱屿 · 海岸私邸</h1><div id="progress">正在准备海岸与房间…</div>
 </section>
+<script>
+setTimeout(function(){
+  var p=document.getElementById('progress')
+  if(p && !p.querySelector('button')) p.innerHTML='海岸资源仍在载入，请检查网络。<br>微信中可点右上角 ··· 选择在浏览器打开。<br><button style="margin:auto" onclick="location.reload()">重试</button>'
+}, 18000)
+</script>
 <script type="module" src="/src/main.ts"></script>
 </body>
 </html>

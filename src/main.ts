@@ -158,7 +158,14 @@ async function start(){
        notify('请先离开门口再关门。');return
      }
      requested.delete(id)
-   }else requested.add(id)
+   }else {
+     if(id==='balcony')requested.delete('curtain')
+     if(id==='curtain'&&requested.has('balcony')){
+        if(Math.abs(walk.pos.z-8)<.4){notify('请先离开门口再合上窗帘。');return}
+        requested.delete('balcony')
+     }
+     requested.add(id)
+   }
  }
  function interact(dt:number){
    const {x,y,z}=walk.pos
@@ -168,7 +175,7 @@ async function start(){
    for(const [key,[,tx,ty,tz,distance]] of Object.entries(targets)){
      const delta=d(tx,ty,tz)
      if(delta<closest&&key!=='curtain'){closest=delta;focus=key}
-     if(key==='curtain'&&d(7.22,H,7.55)<2.07&&x<8.15)focus=key
+     if(key==='curtain'&&d(7.22,H,7.55)<2.07&&x<8.15&&z<8)focus=key
      const prev=fractions.get(key)||0
      const a=limit(prev+(requested.has(key)?1:-1)*dt*1.31,0,1)
      if(a===prev)continue
@@ -179,10 +186,7 @@ async function start(){
      for(const id of key==='curtain'?['curtainL','curtainR']:[key]){
        for(const {mesh,home} of moving.get(id)||[]){
          if(key==='curtain'){
-           const s=id.endsWith('R')?1:-1,anchor=8.85+s*1.97
-           const scale=mesh.userData.restX??=mesh.scale.x
-           mesh.scale.x=scale*(1+eased*1.11)
-           mesh.position.x=anchor+(home.x-anchor)*(1+eased*1.11)
+           if(mesh.morphTargetInfluences)mesh.morphTargetInfluences[0]=eased
          }else if(key==='casement')mesh.position.z=home.z+1.755*eased
          else mesh.position.x=home.x+distance*eased
        }

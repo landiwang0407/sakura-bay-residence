@@ -2,6 +2,8 @@ import * as T from 'three'
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'
 import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js'
 
+import {prepareCurtain} from './curtain'
+
 const url=import.meta.env.BASE_URL+'estate/'
 const loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder)
 const sampler=new T.TextureLoader()
@@ -28,6 +30,7 @@ export function load(scene:T.Scene,name:string) {
       const m=o.material as T.MeshStandardMaterial
       const {action,tex}=o.userData
       if(action){
+        if(action.startsWith('curtain'))prepareCurtain(o,action.endsWith('R')?1:-1)
         if(!moving.has(action))moving.set(action,[])
         moving.get(action)!.push({mesh:o,home:o.position.clone()})
       }

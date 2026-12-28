@@ -9,7 +9,7 @@ const profiles={
   desktop:{width:1500,height:950},
   phone:{width:390,height:844,touch:true,ratio:3},
   tablet:{width:1180,height:820,touch:true,ratio:2},
-  android:{width:412,height:915,touch:true,ratio:2.625},
+  android:{width:412,height:915,touch:true,ratio:2.625,ua:'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36'},
   wechat:{width:393,height:852,touch:true,ratio:3,ua:'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148 MicroMessenger/8.0.56'},
   webkit:{width:390,height:844,touch:true,ratio:2},
   edge:{width:1366,height:768}
@@ -109,6 +109,14 @@ for(const name of keys){
      assert.equal((await state()).quality,2)
      await click('[data-q="-1"]')
      report.checks.push('quality switch')
+     await click('#settings .x')
+     if(await page.evaluate(()=>document.fullscreenEnabled)){
+       await click('#expand')
+       await wait(()=>!!document.fullscreenElement)
+       await click('#expand')
+       await wait(()=>!document.fullscreenElement)
+       report.checks.push('fullscreen round trip')
+     }
    }else if(conf.touch){
      await go('bedroom');await measure('bedroom');await snap('bedroom')
      await go('stair')
